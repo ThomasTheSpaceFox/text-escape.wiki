@@ -6,7 +6,7 @@ welcome to the Furry Text-Escape wiki!
 needs: gtkdialog (for options.sh)
 
 
-make sure to put files in `/root/test-escape/`
+*update* now portable!
 
 if you don't have espeak or don't want to hear the text read to you, change the options in the configuration utility. (options.sh)
 
